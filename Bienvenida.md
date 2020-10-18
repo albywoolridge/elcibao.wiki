@@ -12,3 +12,8 @@ Nuestra verificación es muy sencilla, solo debes dar click o tap a una reaccion
 En el canal #IP-Server en la seccion de Informaciones, debes estar verificado para ver el canal.
 
 ![](https://i.imgur.com/WwGKSmA.png)
+
+### ¿Java o Bedrock?
+Las dos!, actualmente utilizamos un plugin en todos nuestros servidores el cual te permite jugar con personas de PC, Tablet, Consolas y Moviles en todos los modos de juegos de nuestro servidor, solo debes poner nuestra IP y listo!.
+
+### A la hora de registrarme me pide una contraseña / ¿Como me registro?
